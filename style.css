@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+.sale{
+    width: max-content;
+    padding: 5px;
+    border-radius: 7px;
+    background-color: #ffff00;
+    position: absolute;
+    top: 20px;
+}
+.arrowup{
+    width: 70px;
+    height: 70px;
+    background-color: #ffff00;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.arrowup a{
+    font-size: 30px;
+    color: black;
+    font-weight:bold;
+    
+}
+.body{
+    background-color: gray;
+}
+
+.navbar{
+    display: flex;
+    width: 100%;
+    height: 48px;
+    background-color: #ffff00;
+    justify-content: space-between;
+    align-items:center;
+    position: sticky;
+    top: 0px;
+    gap: 15px;
+    z-index: 99;
+
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.disclaimer{
+    width: 100%;
+    height: 38px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.disclaimer:hover{
+    background-color: gray;
+    border: 100%;
+}
+.disclaimer a{
+    color: white;
+    size: 15px;
+    text-decoration: none;
+}
+.links{
+    display: flex;
+    gap: 15px;
+
+}
+.hero-section{
+    width: 100%;
+    height: 100vh;
+    /* border: 1px solid black; */
+    display: flex;
+    padding: 12px;
+    gap: 8px;
+
+}
+.hero-section div{
+    width: 50%;
+    height: 100%;
+
+}
+.hero-section div img{
+border-radius: 15px;
+
+}
+.child1 img{
+    width: 100%;
+    height: 100%;
+
+}
+.child2 div img{
+    width: 100%;
+    height: 100%;
+
+}
+.child2{
+    gap: 8px;
+    flex-direction: column;
+    display: flex;
+
+}
+.child2 div{
+    width: 100%;
+    height: 33%;
+}
+.subchild1{
+    background-color: aquamarine;
+
+}
+.subchild2{
+    background-color: green;
+
+}
+.subchild3{
+    background-color: blue;
+
+}
+h2{
+   align-items: center;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    font-size: 35px;
+
+}
+.parent{
+    display: flex;
+    justify-content:space-between;
+    flex-wrap: wrap;   
+
+}
+.card{
+position: relative;
+width: 191px;
+height: 355px;
+margin-left: 10px;
+margin-top: 10px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+padding: 12px;
+background-color: whitesmoke;
+transition: 0.2s linear;
+
+}
+.card:hover{
+    transform: translateY(-15px);
+}
+.card img{
+    width: 100%;
+    height: 50%;
+    filter: blur(10px);
+    transition: 0.2s;
+
+}
+.card:hover img{
+    filter: blur(0px);
+}
+.card span{
+    text-decoration: line-through;
+    color: beige;
+
+}
+.card button{
+    width: 100%;
+    padding: 12px 8px;
+    background-color: #ffff00;
+     color: black;
+    font-weight: bold;
+    border: none;
+
+}
+.footer{
+	width: 100%;
+	height: 400px;
+	background-color: rgb(5, 4, 4);
+	margin-top: 8px;
+	display: flex;
+	justify-content: center;
+	gap: 18px;
+	padding: 16px;
+	padding: 40px;
+}
+.footer div{
+	width: 300px;
+	height: 100%;
+
+}
+.fchild1,
+.fchild2,
+.fchild3,
+.fchild4
+{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 10px;
+
+}
+.fchilg1 img{
+	width: 120%;
+	height: 120px;
+
+}
+.footer{
+	color: #ffff00;
+}
+.fchild2 ul,
+.fchild3 ul{
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	list-style-type: none;
+}
+.fchild4 input{
+	padding: 5px 10px;
+	border-radius: 6px;
+	border: none;
+}
+.fchild4 input[type="submit"]{
+	background-color: #ffff00;
+	color: black;
+	border: none;
+	font-weight: bold;
+}
+.fchild4 input:hover{
+    background-color:white;
+}
+.navbar i{
+    font-weight: bold;
+    display: none;
+}
+@media sceeen and (max-width:768px) {
+    .navbar .links{
+        display: none;
+    }
+    .navbar i{
+        display: block;
+    }
+    .footer{
+        flex-direction: column;
+        height: max-content;
+    }
+    .arrowup{
+        width: 40px;
+        height: 40px;
+    }
+    .arrowup i{
+        font-size: 10px;
+    }
+}
